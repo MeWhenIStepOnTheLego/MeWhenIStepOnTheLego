@@ -8,7 +8,7 @@ ask request friend = will accept
 <p align="center">
 pony town player since 2023
 <p align="center">
-oui oui baguette
+oui oui baguette 🥖 
 <p align="center">  
 <sub>(updated: monday 30 november 2026)</sub>
 <!--bye-!->
